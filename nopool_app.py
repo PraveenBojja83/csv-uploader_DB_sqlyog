@@ -25,7 +25,7 @@ def get_db_connection():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Madhuri@1990",  # ❗ Replace with your actual password
+        password="xxxxx",  # ❗ Replace with your actual password
         database="praveen_db",
         autocommit=False,
         use_unicode=True,
